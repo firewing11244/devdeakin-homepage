@@ -1,0 +1,23 @@
+.subscribe {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.subscribe h3 {
+  margin-bottom: 5px;
+}
+
+.subscribe .sub-text {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.subscribe input {
+  padding: 5px;
+  margin-right: 5px;
+}
+
+.subscribe button {
+  padding: 5px 10px;
+}
